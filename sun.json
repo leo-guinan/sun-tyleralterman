@@ -1,0 +1,382 @@
+{
+  "id": "sun-tyleralterman",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@tyleralterman Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_659951481032",
+    "display_name": "tyleralterman",
+    "user_id": "@tyleralterman",
+    "description": "Community Archive-derived proof-of-search sun for @tyleralterman.",
+    "document_count": 30186,
+    "word_count": 601287,
+    "active_days": 1846,
+    "emissions": [
+      "Think",
+      "Good",
+      "Ppl",
+      "Don",
+      "Which",
+      "Way"
+    ],
+    "generated_at": "2026-06-28T13:44:04.659429+00:00",
+    "color": "#f59e0b",
+    "mass": 13.307
+  },
+  "planets": [
+    {
+      "id": "planet_0b67c09d316c",
+      "name": "Think",
+      "summary": "Archive cluster around think: 25884 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "now",
+        "here",
+        "things",
+        "these"
+      ],
+      "artifacts": [
+        {
+          "id": "art_0c0183c305c6",
+          "title": "Think receipt from 2024-11-28",
+          "excerpt": "People are playing life as it’s a linear narrative-driven game when it’s actually an open world game https://t.co/1QOigk2XiG",
+          "source_document_id": "1861977638706840030",
+          "timestamp": "2024-11-28T03:37:17+00:00",
+          "url": "https://x.com/tyleralterman/status/1861977638706840030",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, now, here, things."
+        },
+        {
+          "id": "art_e469e2d8c3dd",
+          "title": "Think receipt from 2024-09-06",
+          "excerpt": "Once at a party I told this woman \"you look like you belong everywhere u go\" she said \"I do\" I asked \"can you show me how? like, nonverbally transmit that to me\" and then she did",
+          "source_document_id": "1832186842810139013",
+          "timestamp": "2024-09-06T22:39:18+00:00",
+          "url": "https://x.com/tyleralterman/status/1832186842810139013",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, now, here, things."
+        },
+        {
+          "id": "art_bdb7cb7bf9ee",
+          "title": "Think receipt from 2024-07-10",
+          "excerpt": "lol Daniel Radcliffe trying to stay low-key here in NYC bookstore with baseball hat pulled over face but the baby he's wearing in his front-pouch is goin wild yelling \"daddy!\" and drawing attention",
+          "source_document_id": "1811174935705874509",
+          "timestamp": "2024-07-10T23:05:29+00:00",
+          "url": "https://x.com/tyleralterman/status/1811174935705874509",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, now, here, things."
+        },
+        {
+          "id": "art_9215f54528af",
+          "title": "Think receipt from 2023-08-21",
+          "excerpt": "When did you first discover the malleability of social reality?\n\nFor me, it was when I did my Eagle Scout project (building a boardwalk). I was advised to call up lumberyards and ask for wood for free. I did and the lumberyards were just like \"OK\"",
+          "source_document_id": "1693648303706058820",
+          "timestamp": "2023-08-21T15:36:36+00:00",
+          "url": "https://x.com/tyleralterman/status/1693648303706058820",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, now, here, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_b1826b93ebb4",
+      "proof_score": 1,
+      "mass": 39.081,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_14fb8334fc9b",
+      "name": "Good",
+      "summary": "Archive cluster around good: 1193 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "life",
+        "things",
+        "ppl",
+        "other"
+      ],
+      "artifacts": [
+        {
+          "id": "art_0cbbf92b47e2",
+          "title": "Good receipt from 2023-08-22",
+          "excerpt": "I’m confused about how this is my most viral tweet ever. Anyone have a good theory of why?",
+          "source_document_id": "1693984131066237421",
+          "timestamp": "2023-08-22T13:51:04+00:00",
+          "url": "https://x.com/tyleralterman/status/1693984131066237421",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, life, things, ppl."
+        },
+        {
+          "id": "art_fb66d519d705",
+          "title": "Good receipt from 2024-12-15",
+          "excerpt": "I only hear good things about the Montessori method from this part of twitter. What are some *bad* things about it?\n\n(Great thread btw) https://t.co/vRJU6NsIJ0",
+          "source_document_id": "1868419604672098375",
+          "timestamp": "2024-12-15T22:15:21+00:00",
+          "url": "https://x.com/tyleralterman/status/1868419604672098375",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, life, things, ppl."
+        },
+        {
+          "id": "art_ca3672aec825",
+          "title": "Good receipt from 2024-10-04",
+          "excerpt": "I watch ppl be stuck in bad jobs/relationships/etc for years, unable to hear friends who tell them “this is no good for you.” Also I have been one of these ppl\n\nWhat are friends supposed to do in these scenarios? Just let them get fcked up &amp; be there for them on the other end???",
+          "source_document_id": "1842289532777218551",
+          "timestamp": "2024-10-04T19:43:47+00:00",
+          "url": "https://x.com/tyleralterman/status/1842289532777218551",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, life, things, ppl."
+        },
+        {
+          "id": "art_abe5dd27e4b8",
+          "title": "Good receipt from 2025-03-21",
+          "excerpt": "One of the decade's most important concepts does not yet have a good name:\n• Cognitive security (cog sec)\n• Cognitive immunity\n• Defense against the dark arts\n\nI can't imagine my normie friends or ppl over 60 using any of these. What's a better name?",
+          "source_document_id": "1903203182739853328",
+          "timestamp": "2025-03-21T21:52:53+00:00",
+          "url": "https://x.com/tyleralterman/status/1903203182739853328",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, life, things, ppl."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_518ed0677ab2",
+      "proof_score": 1,
+      "mass": 31.85,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_4d4719e9898d",
+      "name": "Ppl",
+      "summary": "Archive cluster around ppl: 934 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "ppl",
+        "don",
+        "other",
+        "know",
+        "most"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4bb8aa34b28f",
+          "title": "Ppl receipt from 2024-06-10",
+          "excerpt": "Biggest mistake ppl make in trying to find their authentic self is thinking it has any particular shape. “I am an artist” “I am a warrior” no sir, those are just identities – the authentic self is that formless thing which can maintain integrity across identities",
+          "source_document_id": "1799988868948877381",
+          "timestamp": "2024-06-10T02:16:03+00:00",
+          "url": "https://x.com/tyleralterman/status/1799988868948877381",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, don, other, know."
+        },
+        {
+          "id": "art_c3b050571849",
+          "title": "Ppl receipt from 2025-01-21",
+          "excerpt": "Ppl underestimate how proactive you need to be to make friends as an adult\n\nFor most of human history, adult friendship was a side effect of contexts where repeated casual interaction was ensured: neighborhoods, church, associations, etc\n\nThese contexts have largely… https://t.co/aCX5PYDUD4",
+          "source_document_id": "1881743439852720424",
+          "timestamp": "2025-01-21T16:39:31+00:00",
+          "url": "https://x.com/tyleralterman/status/1881743439852720424",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, don, other, know."
+        },
+        {
+          "id": "art_d7dae001f52c",
+          "title": "Ppl receipt from 2023-12-12",
+          "excerpt": "This feels like a dumb question but…why aren’t there more viruses that *improve* humans? Wouldn’t such viruses be selected for over time, since ppl would be actively trying to contract the virus? Like “I heard bloopovirus improves digestion &amp; skin, I’m gonna go try to get it” ?",
+          "source_document_id": "1734616825709642084",
+          "timestamp": "2023-12-12T16:50:53+00:00",
+          "url": "https://x.com/tyleralterman/status/1734616825709642084",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, don, other, know."
+        },
+        {
+          "id": "art_d019d3922ca0",
+          "title": "Ppl receipt from 2024-06-03",
+          "excerpt": "Such a blackpill to learn that most people regarded as \"really smart\" are actually doing a complicated logic game of moving around abstractions that don't actually map onto the physical/social world, while practical know-how ppl are comparatively low-status",
+          "source_document_id": "1797688622776488272",
+          "timestamp": "2024-06-03T17:55:41+00:00",
+          "url": "https://x.com/tyleralterman/status/1797688622776488272",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ppl, don, other, know."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_f887a1bac96b",
+      "proof_score": 1,
+      "mass": 31.542,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_0e0d75bc80e4",
+      "name": "Don",
+      "summary": "Archive cluster around don: 766 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "need",
+        "things"
+      ],
+      "artifacts": [
+        {
+          "id": "art_644ac618fb15",
+          "title": "Don receipt from 2024-10-14",
+          "excerpt": "I get along best with people who have low-key megalomania, like they secretly suspect they might be the messiah but don’t make a bit deal about it",
+          "source_document_id": "1845858572451590202",
+          "timestamp": "2024-10-14T16:05:52+00:00",
+          "url": "https://x.com/tyleralterman/status/1845858572451590202",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        },
+        {
+          "id": "art_c1d37da28874",
+          "title": "Don receipt from 2025-04-22",
+          "excerpt": "Did you know that u can just turn up the pleasure of being alive arbitrarily, without external cause? You don't even need to \"know how\" to do it, you can just pretend that you already know and it works\n\nIs there any reason to not just leave it dialed up?",
+          "source_document_id": "1914522537779749319",
+          "timestamp": "2025-04-22T03:31:57+00:00",
+          "url": "https://x.com/tyleralterman/status/1914522537779749319",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        },
+        {
+          "id": "art_12bb2ca30032",
+          "title": "Don receipt from 2022-07-20",
+          "excerpt": "My gender theory of shopping is that men don’t like it bc contemporary men’s clothing is designed to b boring",
+          "source_document_id": "1549716968927895553",
+          "timestamp": "2022-07-20T11:24:52+00:00",
+          "url": "https://x.com/tyleralterman/status/1549716968927895553",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        },
+        {
+          "id": "art_3c256d7982ea",
+          "title": "Don receipt from 2025-05-06",
+          "excerpt": "Most people don't need \"community\" they need 2-5 friends who would storm the gates of hell with them + bring them soup when sick\n\n...but you typically DO need community to find &amp; sustain those relationships. So you do need community",
+          "source_document_id": "1919810604715450513",
+          "timestamp": "2025-05-06T17:44:51+00:00",
+          "url": "https://x.com/tyleralterman/status/1919810604715450513",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c73ddd2bc41e",
+      "proof_score": 1,
+      "mass": 30.176,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_8cd7f9895ec7",
+      "name": "Which",
+      "summary": "Archive cluster around which: 784 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "which",
+        "things",
+        "way",
+        "most",
+        "these"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7d14c45c490d",
+          "title": "Which receipt from 2025-05-06",
+          "excerpt": "I see lots of people finding \"community\" but still being lonely bc they end up with just 50 friendquaintances\n\n They haven't realized that community is a garden for extremely tight bonds to grow, which requires showing up for people (especially when inconvenient) https://t.co/vkxwKRABhn",
+          "source_document_id": "1919811514854150431",
+          "timestamp": "2025-05-06T17:48:28+00:00",
+          "url": "https://x.com/tyleralterman/status/1919811514854150431",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, things, way, most."
+        },
+        {
+          "id": "art_926ea07425b4",
+          "title": "Which receipt from 2022-11-19",
+          "excerpt": "Here’s a really simple tip a teacher gave me which blew my mind at the time. According to him, outside of the West meditation is often seen as something that you do with your *body* rather than something that you do with your mind. His advice to me was “meditate with your body.”",
+          "source_document_id": "1594037413818556416",
+          "timestamp": "2022-11-19T18:38:29+00:00",
+          "url": "https://x.com/tyleralterman/status/1594037413818556416",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, things, way, most."
+        },
+        {
+          "id": "art_0a7e23c80bf8",
+          "title": "Which receipt from 2023-10-03",
+          "excerpt": "Despite earth’s magnetic field being *extremely weak*, many animals have evolved to sense it\n\nWhy have no animals been discovered to sense the EM fields of each other’s brains, which are comparatively stronger (by many orders of magnitude) than the magnetic field of the earth? https://t.co/lb5dtEW3ss",
+          "source_document_id": "1709302556344647728",
+          "timestamp": "2023-10-03T20:21:01+00:00",
+          "url": "https://x.com/tyleralterman/status/1709302556344647728",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, things, way, most."
+        },
+        {
+          "id": "art_3a5fada0d2f5",
+          "title": "Which receipt from 2024-02-22",
+          "excerpt": "My friends and I founded a university over the summer and...it's going great?! And it's been surprisingly painless to start and run?! \n\nIt's a \"network university,\" which is our fancy term for a new type of social institution: one that transforms an existing network into a social…",
+          "source_document_id": "1760785384143773934",
+          "timestamp": "2024-02-22T21:55:24+00:00",
+          "url": "https://x.com/tyleralterman/status/1760785384143773934",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, things, way, most."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_9da465bd62fe",
+      "proof_score": 1,
+      "mass": 30.513,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_3b45939faacd",
+      "name": "Way",
+      "summary": "Archive cluster around way: 625 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "way",
+        "world",
+        "same",
+        "actually",
+        "things"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e3c6e664e6ce",
+          "title": "Way receipt from 2024-08-09",
+          "excerpt": "On Finding Your People:\nI’m told I have an unusual talent for finding wonderful people. Below is my strategy for having a rich social life in any large city\n\nDisclaimer: This will require you acting in a way that is not normal. You may need to decide whether you want to be normal…",
+          "source_document_id": "1822028645113933944",
+          "timestamp": "2024-08-09T21:54:15+00:00",
+          "url": "https://x.com/tyleralterman/status/1822028645113933944",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, world, same, actually."
+        },
+        {
+          "id": "art_c02832d84a12",
+          "title": "Way receipt from 2024-03-11",
+          "excerpt": "Wild that people take on high-paying careers to afford a life of massages, luxury apts, and fancy food that then just primarily become a way to treat the emotional damage of the high-paying career",
+          "source_document_id": "1767265645949820959",
+          "timestamp": "2024-03-11T19:05:38+00:00",
+          "url": "https://x.com/tyleralterman/status/1767265645949820959",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, world, same, actually."
+        },
+        {
+          "id": "art_c3efdff70d34",
+          "title": "Way receipt from 2024-03-10",
+          "excerpt": "Kinda horrifying that the best way to keep your kid occupied when you’re an overworked nuclear family without childcare support is to give the kid an iPad full of apps that will ruin their dopaminergic system for life. Like “quiet down, sonny, here’s some hard drugs”",
+          "source_document_id": "1766965489094234474",
+          "timestamp": "2024-03-10T23:12:55+00:00",
+          "url": "https://x.com/tyleralterman/status/1766965489094234474",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, world, same, actually."
+        },
+        {
+          "id": "art_37e3b90798c6",
+          "title": "Way receipt from 2024-09-28",
+          "excerpt": "If you're trying to change your lover/kin/friend, you better understand the precise way their existing patterns are load-bearing",
+          "source_document_id": "1840135577724998130",
+          "timestamp": "2024-09-28T21:04:44+00:00",
+          "url": "https://x.com/tyleralterman/status/1840135577724998130",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, world, same, actually."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_26017d2cec24",
+      "proof_score": 0.994,
+      "mass": 29.663,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
